@@ -1,0 +1,313 @@
+Padauk Mart - Branch sales export,,,,,,,,
+Month: Mar 2025,,,,,,,,
+Sale Date,Invoice,Line,Branch - Staff,Product ID,Qty,Unit Price,Payment,Note
+01-Mar-2025,INV-00281,508,Naypyitaw -  Ko Kyaw,P06,1,"4,800",Cash,
+01-Mar-2025,INV-00281,509,Naypyitaw - Ko Kyaw,P04,2,"6,800",cash,check
+01-Mar-2025,INV-00282,510,yangon downtown - Ko Aung,P02,4,"9,500",Mobile Pay,
+01-Mar-2025,INV-00282,510,yangon downtown - Ko Aung,P02,4,"9,500",Mobile Pay,
+01-Mar-2025,INV-00282,511,Yangon Downtown - Ko Aung,P02,1,"9,500",mobile pay,
+01-Mar-2025,INV-00282,512,ygn downtown - ko aung,P08,2,"3,200",mobile pay,
+01-Mar-2025,INV-00283,513,Mdy - Ko Min,P09,3,"7,900",Cash,
+01-Mar-2025,INV-00284,514,TAUNGGYI - Ma Su,P07,3,"5,500",CASH,check
+01-Mar-2025,INV-00285,515,Taunggyi - ko htet,P04,2,"6,800",card,check
+01-Mar-2025,INV-00285,516,Taunggyi - Ko Htet,P01,1,"18,500",Card,
+02-Mar-2025,INV-00286,517,Yangon Downtown - Ko Aung,P02,4,"9,500",Cash,
+02-Mar-2025,INV-00286,518,Yangon Downtown - KO AUNG,P08,3,"3,200",Cash,
+02-Mar-2025,INV-00287,519,Naypyitaw - Ma Nilar,P03,1,"12,000",CASH,check
+,,,,,,,,
+02-Mar-2025,INV-00287,520,NAYPYITAW - Ma Nilar,P04,4,"6,800",Cash,
+02-Mar-2025,INV-00288,521,Naypyitaw - KO KYAW,P09,2,"7,900",mobile pay,
+02-Mar-2025,INV-00288,522,Naypyitaw - Ko Kyaw,P10,1,"4,200",mobile pay,
+02-Mar-2025,INV-00289,523,yangon hlaing - ma thida,P08,3,"3,200",Cash,
+02-Mar-2025,INV-00289,524,Yangon Hlaing - Ma Thida,P08,2,"3,200",Cash,
+02-Mar-2025,INV-00289,525,Yangon Hlaing - Ma Thida,P02,4,"9,500",Cash,
+02-Mar-2025,INV-00290,526, Yangon Hlaing - Ko Zaw,P08,1,"3,200", Mobile Pay,
+02-Mar-2025,INV-00290,527,Yangon Hlaing - Ko Zaw,P04,3,"6,800",mobile pay,promo
+02-Mar-2025,INV-00290,528,Yangon Hlaing   - Ko Zaw,P01,1,"18,500",mobile pay,promo
+03-Mar-2025,INV-00291,529,Mandalay   -  Ma Ei,P02,3,"9,500",Cash,
+03-Mar-2025,INV-00291,530,Mdy - Ma Ei,P06,1,"4,800",Cash,
+03-Mar-2025,INV-00291,531,Mandalay - Ma Ei  ,P03,2,"12,000",Cash  ,check
+03-Mar-2025,INV-00292,532,Mandalay - ko min,P05,4,"11,500",CASH,
+03-Mar-2025,INV-00292,533,Mandalay   - Ko Min,P02,1,"9,500",Cash,
+03-Mar-2025,INV-00293,534,Ygn Downtown - Ma Hnin,P04,1,"6,800",Mobile Pay,check
+03-Mar-2025,INV-00293,535,Yangon Downtown - Ma Hnin,P03,2,"12,000",mobile pay,
+04-Mar-2025,INV-00294,536,Yangon Hlaing   - ma thida,P06,10,"4,800",MOBILE PAY,
+04-Mar-2025,INV-00294,537,Yangon Hlaing - Ma Thida  ,P06,16,"4,800",Mobile Pay  ,
+04-Mar-2025,INV-00295,538, Yangon Hlaing - Ko Zaw,P03,4,"12,000",Cash,
+04-Mar-2025,INV-00295,539,Yangon Hlaing - ko zaw,P07,1,"5,500",Cash,
+04-Mar-2025,INV-00295,540,Yangon Hlaing - Ko Zaw  ,P06,4,"4,800",Cash,promo
+04-Mar-2025,INV-00296,541,Yangon Downtown - MA HNIN,P04,2,"6,800",cash,
+04-Mar-2025,INV-00297,542,Taunggyi - KO HTET,P01,1,"18,500",CARD,
+04-Mar-2025,INV-00297,543,taunggyi - Ko Htet,P02,1,"9,500",Card,
+04-Mar-2025,INV-00298,544,Ygn Downtown - Ko Aung,P05,1,"11,500",mobile pay,check
+04-Mar-2025,INV-00298,545,yangon downtown - Ko Aung,P04,1,"6,800",mobile pay,promo
+04-Mar-2025,INV-00299,546,YGN HLAING - Ko Zaw,P02,2,"9,500",Cash,
+05-Mar-2025,INV-00300,547,naypyitaw - ma nilar,P05,1,"11,500",Mobile Pay,
+05-Mar-2025,INV-00301,548,yangon downtown - KO AUNG,P03,2,"12,000",mobile pay,
+05-Mar-2025,INV-00301,549, Yangon Downtown - Ko Aung,P09,1,"7,900",Mobile Pay,
+05-Mar-2025,INV-00301,550,Ygn Downtown - Ko Aung,P01,4,"18,500",Mobile Pay,promo
+05-Mar-2025,INV-00302,551,Taunggyi - Ko Htet,P02,1,"9,500",Cash,
+05-Mar-2025,INV-00302,552,TAUNGGYI - Ko Htet,P07,3,"5,500",Cash,
+05-Mar-2025,INV-00303,553,yangon downtown - MA HNIN,P02,4,"9,500",Mobile Pay,check
+05-Mar-2025,INV-00304,554,Taunggyi -  Ko Htet,P08,12,"3,200",Mobile Pay,
+05-Mar-2025,INV-00304,555,taunggyi - Ko Htet  ,P05,11,"11,500",mobile pay,
+05-Mar-2025,INV-00304,556,Taunggyi - Ko Htet,P09,16,"7,900",Mobile Pay,
+06-Mar-2025,INV-00305,557,Yangon Downtown -  Ko Aung,P08,8,"3,200",Mobile Pay,
+06-Mar-2025,INV-00305,558,Yangon Downtown - ko aung,P06,12,"4,800",Mobile Pay,
+06-Mar-2025,INV-00306,559,mandalay - Ko Min,P02,2,"9,500",Mobile Pay  ,
+06-Mar-2025,INV-00307,560,Taunggyi   - Ko Htet,P08,4,"3,200",Mobile Pay  ,
+06-Mar-2025,INV-00308,561,Ygn Downtown - Ma Hnin,P06,1,"4,800",Cash,promo
+06-Mar-2025,INV-00309,562,Naypyitaw - Ma Nilar,P05,1,"11,500",MOBILE PAY,
+06-Mar-2025,INV-00309,563,Naypyitaw - Ma Nilar,P04,1,"6,800",Mobile Pay,
+06-Mar-2025,INV-00309,564,NAYPYITAW - Ma Nilar,P03,1,"12,000", Mobile Pay,
+06-Mar-2025,INV-00310,565,Naypyitaw - Ko Kyaw,P02,10,"9,500",Mobile Pay,
+06-Mar-2025,INV-00310,566,Naypyitaw -  Ko Kyaw,P06,14,"4,800",Mobile Pay,promo
+06-Mar-2025,INV-00310,567,Naypyitaw - Ko Kyaw,P02,14,"9,500",Mobile Pay,check
+06-Mar-2025,INV-00311,568,Taunggyi - ma su,P03,3,"12,000",Mobile Pay  ,
+06-Mar-2025,INV-00311,569, Taunggyi - Ma Su,P02,3,"9,500",mobile pay,
+06-Mar-2025,INV-00311,570,Taunggyi - Ma Su,P07,2,"5,500",Mobile Pay,check
+07-Mar-2025,INV-00312,571,Ygn Hlaing - Ko Zaw  ,P07,1,"5,500",Card,
+07-Mar-2025,INV-00312,572,YANGON HLAING - Ko Zaw,P03,1,"12,000",Card,
+07-Mar-2025,INV-00312,573,Yangon Hlaing   - Ko Zaw,P01,2,"18,500",CARD,check
+07-Mar-2025,INV-00313,574,Taunggyi - Ma Su,P04,11,"6,800",cash,
+07-Mar-2025,INV-00314,575,mandalay - Ma Ei  ,P10,1,"4,200",cash,check
+07-Mar-2025,INV-00315,576,Ygn Hlaing - Ma Thida,P06,1,"4,800",cash,
+07-Mar-2025,INV-00315,577,Yangon Hlaing - Ma Thida  ,P01,2,"18,500",Cash,
+07-Mar-2025,INV-00316,578,Mandalay   - Ko Min,P09,1,"7,900",Mobile Pay,check
+08-Mar-2025,INV-00317,579,ygn downtown - Ko Aung,P06,1,"4,800",Mobile Pay,
+08-Mar-2025,INV-00318,580,Mandalay - Ko Min,P04,2,"6,800",Cash  ,
+08-Mar-2025,INV-00318,581,mandalay - ko min,P04,1,"6,800", Cash,
+08-Mar-2025,INV-00319,582, Mandalay - Ma Ei,P07,4,"5,500",MOBILE PAY,
+08-Mar-2025,INV-00320,583,Yangon Hlaing   - KO ZAW,P03,2,"12,000", Cash,
+08-Mar-2025,INV-00321,584,Mandalay - Ma Ei,P10,4,"4,200", Mobile Pay,
+08-Mar-2025,INV-00321,585,Mandalay - ma ei,P05,1,"11,500",mobile pay,
+08-Mar-2025,INV-00321,586,MANDALAY - Ma Ei,P05,2,"11,500",MOBILE PAY,
+08-Mar-2025,INV-00322,587,Yangon Hlaing   - Ma Thida,P06,3,"4,800", Mobile Pay,
+09-Mar-2025,INV-00323,588,Mdy - ko min,P08,4,"3,200",CASH,
+09-Mar-2025,INV-00323,589,mdy - Ko Min,P05,1,"11,500",Cash,
+09-Mar-2025,INV-00324,590,Yangon Downtown   - Ko Aung,P03,3,"12,000",Cash,
+09-Mar-2025,INV-00325,591,Yangon Downtown - Ma Hnin,P06,4,"4,800",cash,promo
+09-Mar-2025,INV-00325,592,ygn downtown - ma hnin,P01,2,"18,500",Cash,
+09-Mar-2025,INV-00325,593,yangon downtown - MA HNIN,P01,3,"18,500",Cash,
+09-Mar-2025,INV-00326,594,Mandalay - MA EI,P05,1,"11,500",cash,
+09-Mar-2025,INV-00327,595,Yangon Downtown - Ma Hnin,P06,1,"4,800",mobile pay,
+09-Mar-2025,INV-00327,596,Yangon Downtown - Ma Hnin,P08,4,"3,200",mobile pay,promo
+10-Mar-2025,INV-00328,597,TAUNGGYI - Ma Su  ,P08,2,"3,200",Card,
+10-Mar-2025,INV-00328,598,Taunggyi - Ma Su,P06,1,"4,800",Card,
+10-Mar-2025,INV-00328,599,Taunggyi -  Ma Su,P08,2,"3,200",card,
+10-Mar-2025,INV-00329,600,NAYPYITAW - Ma Nilar,P01,1,"18,500",Cash,
+10-Mar-2025,INV-00330,601, Yangon Downtown - Ko Aung,P02,4,"9,500",Cash,check
+10-Mar-2025,INV-00330,602,Yangon Downtown   -  Ko Aung,P02,1,"9,500",Cash,
+10-Mar-2025,INV-00330,603,Yangon Downtown - Ko Aung,P09,1,"7,900",Cash,
+10-Mar-2025,INV-00331,604,YGN DOWNTOWN - Ma Hnin,P02,9,"9,500",cash,
+10-Mar-2025,INV-00331,605,Yangon Downtown - ma hnin,P08,14,"3,200",cash,
+10-Mar-2025,INV-00331,606,Ygn Downtown   - ma hnin,P06,8,"4,800",cash,check
+10-Mar-2025,INV-00332,607,Naypyitaw - ma nilar,P02,1,"9,500", Cash,
+10-Mar-2025,INV-00332,607,Naypyitaw - ma nilar,P02,1,"9,500", Cash,
+10-Mar-2025,INV-00332,608,naypyitaw - Ma Nilar,P04,1,"6,800",CASH,
+10-Mar-2025,INV-00332,609, Naypyitaw - ma nilar,P06,3,"4,800",Cash,
+11-Mar-2025,INV-00333,610,mdy - ma ei,P05,2,"11,500",cash,
+11-Mar-2025,INV-00334,611,Yangon Hlaing - Ko Zaw,P07,2,"5,500",Mobile Pay,
+11-Mar-2025,INV-00334,612,yangon hlaing - Ko Zaw,P07,4,"5,500",mobile pay,
+11-Mar-2025,INV-00334,613,Yangon Hlaing - ko zaw,P10,3,"4,200",mobile pay,
+11-Mar-2025,INV-00335,614,Yangon Hlaing - ma thida,P10,3,"4,200",card,
+11-Mar-2025,INV-00335,615,Yangon Hlaing - Ma Thida,P04,2,"6,800",card,
+11-Mar-2025,INV-00336,616,naypyitaw - Ma Nilar,P02,2,"9,500",Cash,
+11-Mar-2025,INV-00336,617,Naypyitaw - Ma Nilar,P04,3,"6,800",Cash,
+11-Mar-2025,INV-00337,618,Taunggyi -  Ko Htet,P02,1,"9,500",Cash,
+11-Mar-2025,INV-00337,619,Taunggyi - Ko Htet,P05,1,"11,500",Cash,
+12-Mar-2025,INV-00338,620,MANDALAY - Ko Min,P10,1,"4,200",Cash,check
+12-Mar-2025,INV-00339,621,Ygn Hlaing - Ma Thida,P01,8,"18,500",Cash,
+12-Mar-2025,INV-00339,622,Yangon Hlaing - Ma Thida,P07,8,"5,500",cash,
+12-Mar-2025,INV-00340,623, Ygn Hlaing - ma thida,P01,11,"18,500",Mobile Pay,check
+12-Mar-2025,INV-00340,624,yangon hlaing - ma thida,P02,11,"9,500",Mobile Pay,
+12-Mar-2025,INV-00341,625,TAUNGGYI - Ma Su,P01,1,"18,500",Mobile Pay,
+12-Mar-2025,INV-00341,626,Taunggyi - MA SU,P01,1,"18,500",Mobile Pay,
+12-Mar-2025,INV-00342,627,taunggyi - KO HTET,P07,15,"5,500",Cash,
+12-Mar-2025,INV-00343,628,yangon downtown - Ko Aung  ,P07,1,"5,500", Mobile Pay,
+12-Mar-2025,INV-00343,629,yangon downtown - Ko Aung,P07,2,"5,500",Mobile Pay,
+13-Mar-2025,INV-00344,630,Yangon Downtown - Ko Aung,P06,1,"4,800",Cash,
+13-Mar-2025,INV-00345,631,yangon hlaing - Ma Thida,P02,2,"9,500",Cash,
+13-Mar-2025,INV-00346,632,Ygn Hlaing - Ma Thida  ,P08,3,"3,200",Mobile Pay,
+13-Mar-2025,INV-00346,633, Yangon Hlaing - MA THIDA,P02,2,"9,500",Mobile Pay,promo
+13-Mar-2025,INV-00347,634,Ygn Downtown - ko aung,P02,2,"9,500",Mobile Pay,
+14-Mar-2025,INV-00348,635,YGN HLAING - Ko Zaw,P10,3,"4,200",Cash,
+14-Mar-2025,INV-00348,636,Ygn Hlaing - KO ZAW,P01,2,"18,500",Cash,
+14-Mar-2025,INV-00349,637,Mandalay - Ma Ei  ,P08,3,"3,200",cash,promo
+14-Mar-2025,INV-00349,638,Mandalay - ma ei,P08,3,"3,200",Cash  ,
+14-Mar-2025,INV-00350,639,Yangon Downtown - Ma Hnin,P06,1,"4,800",Mobile Pay,
+14-Mar-2025,INV-00350,640,Ygn Downtown - ma hnin,P10,2,"4,200",Mobile Pay,
+14-Mar-2025,INV-00350,640,Ygn Downtown - ma hnin,P10,2,"4,200",Mobile Pay,
+14-Mar-2025,INV-00350,641,Ygn Downtown - Ma Hnin,P02,4,"9,500",Mobile Pay,promo
+14-Mar-2025,INV-00351,642,Ygn Hlaing - Ma Thida,P10,2,"4,200",Cash,
+14-Mar-2025,INV-00351,643,YANGON HLAING - Ma Thida,P02,3,"9,500",Cash,
+15-Mar-2025,INV-00352,644,Yangon Downtown - Ko Aung,P07,1,"5,500",Cash,
+15-Mar-2025,INV-00353,645,Taunggyi - Ko Htet,P03,1,"12,000",MOBILE PAY,promo
+15-Mar-2025,INV-00353,646,Taunggyi - Ko Htet,P02,3,"9,500",Mobile Pay,
+15-Mar-2025,INV-00354,647,Ygn Hlaing - ko zaw,P09,4,"7,900",Cash  ,
+15-Mar-2025,INV-00354,648,Yangon Hlaing   - Ko Zaw,P09,2,"7,900", Cash,
+15-Mar-2025,INV-00354,649,Yangon Hlaing - KO ZAW,P02,1,"9,500",Cash,
+15-Mar-2025,INV-00355,650,Yangon Hlaing - MA THIDA,P04,1,"6,800",Mobile Pay  ,
+15-Mar-2025,INV-00355,651,YANGON HLAING - Ma Thida,P08,1,"3,200",Mobile Pay,
+15-Mar-2025,INV-00356,652,Yangon Downtown - Ko Aung,P07,2,"5,500",Cash,
+15-Mar-2025,INV-00356,653,Yangon Downtown - Ko Aung,P03,4,"12,000",Cash,promo
+15-Mar-2025,INV-00356,654,yangon downtown - Ko Aung,P01,1,"18,500",CASH,check
+16-Mar-2025,INV-00357,655,Yangon Downtown - Ko Aung,P03,1,"12,000",cash,
+16-Mar-2025,INV-00358,656, Mandalay - Ma Ei,P04,1,"6,800",mobile pay,check
+16-Mar-2025,INV-00359,657,Yangon Downtown   - Ko Aung,P02,1,"9,500",mobile pay,promo
+16-Mar-2025,INV-00359,658,Ygn Downtown - Ko Aung,P09,1,"7,900",Mobile Pay,
+16-Mar-2025,INV-00360,659,Ygn Hlaing   - ko zaw,P01,2,"18,500", Card,promo
+16-Mar-2025,INV-00360,660,YANGON HLAING - Ko Zaw,P02,2,"9,500", Card,
+16-Mar-2025,INV-00361,661,Mdy - Ko Min  ,P05,4,"11,500",Cash,
+16-Mar-2025,INV-00361,662,Mdy   - Ko Min,P04,2,"6,800",Cash,
+16-Mar-2025,INV-00361,663,Mdy - Ko Min  ,P03,4,"12,000",Cash,
+16-Mar-2025,INV-00362,664,Yangon Downtown - Ma Hnin,P03,3,"12,000",cash,
+16-Mar-2025,INV-00362,665,Ygn Downtown - Ma Hnin,P05,2,"11,500",Cash,
+17-Mar-2025,INV-00363,666,taunggyi - Ma Su,P07,4,"5,500",Mobile Pay  ,
+17-Mar-2025,INV-00363,667,Taunggyi - Ma Su,P02,1,"9,500",mobile pay,
+17-Mar-2025,INV-00363,668,Taunggyi - ma su,P04,3,"6,800",mobile pay,
+17-Mar-2025,INV-00364,669,Naypyitaw   - Ko Kyaw,P01,2,"18,500",Cash,
+17-Mar-2025,INV-00364,670,NAYPYITAW - KO KYAW,P08,4,"3,200",Cash,
+17-Mar-2025,INV-00365,671,Yangon Downtown - Ko Aung,P07,2,"5,500", Mobile Pay,
+17-Mar-2025,INV-00366,672,Yangon Hlaing   - ma thida,P04,1,"6,800",Mobile Pay,
+17-Mar-2025,INV-00366,673,Yangon Hlaing   - Ma Thida  ,P06,3,"4,800",MOBILE PAY,
+,,,,,,,,
+18-Mar-2025,INV-00367,674,MANDALAY - ma ei,P03,13,"12,000",Mobile Pay,
+18-Mar-2025,INV-00367,675,Mdy - Ma Ei,P10,16,"4,200",Mobile Pay,
+18-Mar-2025,INV-00367,676,Mandalay - Ma Ei,P09,11,"7,900",mobile pay,
+18-Mar-2025,INV-00368,677,Naypyitaw - Ma Nilar,P03,3,"12,000",Mobile Pay,
+18-Mar-2025,INV-00369,678,Taunggyi - Ma Su,P01,1,"18,500",Cash,
+18-Mar-2025,INV-00370,679,Yangon Hlaing - Ko Zaw  ,P01,1,"18,500",cash,
+18-Mar-2025,INV-00371,680,naypyitaw - Ko Kyaw,P05,14,"11,500",MOBILE PAY,check
+18-Mar-2025,INV-00371,681,Naypyitaw - Ko Kyaw,P07,16,"5,500",Mobile Pay,
+18-Mar-2025,INV-00372,682,Mdy - Ma Ei,P09,2,"7,900",Mobile Pay,
+19-Mar-2025,INV-00373,683,Yangon Downtown - Ko Aung,P04,2,"6,800",Cash  ,
+19-Mar-2025,INV-00373,684,Yangon Downtown - ko aung,P01,1,"18,500",cash,
+19-Mar-2025,INV-00373,685, Yangon Downtown -  Ko Aung,P05,1,"11,500",Cash,
+19-Mar-2025,INV-00374,686,Ygn Downtown - KO AUNG,P01,4,"18,500",Mobile Pay,
+19-Mar-2025,INV-00374,687,Yangon Downtown - KO AUNG,P10,1,"4,200",mobile pay,
+19-Mar-2025,INV-00375,688, Taunggyi - Ko Htet,P06,3,"4,800",Card,
+19-Mar-2025,INV-00375,689,TAUNGGYI - KO HTET,P04,3,"6,800",Card,
+19-Mar-2025,INV-00376,690,Yangon Downtown -  Ko Aung,P05,15,"11,500",mobile pay,
+19-Mar-2025,INV-00376,691,Ygn Downtown - Ko Aung  ,P01,14,"18,500",mobile pay,
+19-Mar-2025,INV-00376,692,yangon downtown - Ko Aung,P10,14,"4,200",Mobile Pay,
+19-Mar-2025,INV-00377,693,Ygn Downtown - Ko Aung,P07,2,"5,500",CARD,
+19-Mar-2025,INV-00378,694,taunggyi - Ko Htet,P06,3,"4,800",cash,
+19-Mar-2025,INV-00378,695,Taunggyi   - ko htet,P07,1,"5,500", Cash,promo
+19-Mar-2025,INV-00378,696,Taunggyi - Ko Htet,P02,1,"9,500",cash,
+20-Mar-2025,INV-00379,697,Yangon Hlaing -  Ko Zaw,P05,4,"11,500",Cash,
+20-Mar-2025,INV-00379,698,yangon hlaing - Ko Zaw,P04,4,"6,800",cash,
+20-Mar-2025,INV-00380,699,Naypyitaw - Ma Nilar,P01,12,"18,500",Cash  ,
+20-Mar-2025,INV-00380,700,Naypyitaw - Ma Nilar,P01,16,"18,500",Cash  ,
+20-Mar-2025,INV-00380,701,Naypyitaw   - ma nilar,P05,10,"11,500",Cash,
+20-Mar-2025,INV-00381,702,Taunggyi - ma su,P03,3,"12,000", Card,promo
+20-Mar-2025,INV-00381,703,Taunggyi - Ma Su,P09,4,"7,900",Card,check
+20-Mar-2025,INV-00381,704,Taunggyi - Ma Su,P09,1,"7,900", Card,
+20-Mar-2025,INV-00382,705,Yangon Downtown - Ma Hnin,P02,4,"9,500",mobile pay,promo
+20-Mar-2025,INV-00383,706,mdy - Ma Ei,P06,1,"4,800",mobile pay,
+20-Mar-2025,INV-00383,707,MANDALAY - ma ei,P09,4,"7,900",mobile pay,
+20-Mar-2025,INV-00383,708,Mdy - MA EI,P10,2,"4,200",mobile pay,
+20-Mar-2025,INV-00384,709,Ygn Hlaing - Ma Thida  ,P01,4,"18,500",Cash,
+20-Mar-2025,INV-00384,710, Yangon Hlaing - Ma Thida,P01,1,"18,500",Cash,promo
+21-Mar-2025,INV-00385,711,Mandalay - KO MIN,P07,1,"5,500",Cash  ,check
+21-Mar-2025,INV-00386,712, Naypyitaw - ko kyaw,P09,1,"7,900",mobile pay,
+21-Mar-2025,INV-00386,713,naypyitaw - KO KYAW,P09,1,"7,900",mobile pay,
+21-Mar-2025,INV-00387,714,Yangon Downtown - Ko Aung,P08,1,"3,200",mobile pay,
+21-Mar-2025,INV-00388,715,Mdy - Ma Ei  ,P06,1,"4,800",MOBILE PAY,
+21-Mar-2025,INV-00388,716,Mdy - Ma Ei,P10,1,"4,200",mobile pay,check
+21-Mar-2025,INV-00388,717, Mandalay - Ma Ei,P06,2,"4,800",mobile pay,
+21-Mar-2025,INV-00389,718,Ygn Downtown - Ma Hnin,P09,2,"7,900",CASH,check
+22-Mar-2025,INV-00390,719,Yangon Downtown - Ko Aung,P03,2,"12,000",Cash  ,
+22-Mar-2025,INV-00391,720,Yangon Downtown - Ko Aung,P06,2,"4,800",Cash,promo
+22-Mar-2025,INV-00391,721,YGN DOWNTOWN - Ko Aung,P09,1,"7,900",Cash,
+22-Mar-2025,INV-00392,722,Yangon Hlaing - Ma Thida,P05,2,"11,500",Cash,
+22-Mar-2025,INV-00393,723,Yangon Downtown - Ma Hnin,P04,4,"6,800",mobile pay,
+23-Mar-2025,INV-00394,724,Naypyitaw   - Ko Kyaw,P05,3,"11,500",Mobile Pay,
+23-Mar-2025,INV-00394,725,Naypyitaw - ko kyaw,P01,2,"18,500",Mobile Pay,promo
+23-Mar-2025,INV-00395,726,Ygn Downtown - Ma Hnin,P07,1,"5,500",Mobile Pay,
+23-Mar-2025,INV-00396,727,Mandalay - Ma Ei,P01,2,"18,500",Cash,
+23-Mar-2025,INV-00396,728,Mdy - Ma Ei,P02,2,"9,500",Cash,
+23-Mar-2025,INV-00396,729,Mandalay   - ma ei,P02,2,"9,500",cash,
+23-Mar-2025,INV-00397,730,yangon downtown - Ko Aung,P01,1,"18,500",CASH,
+23-Mar-2025,INV-00397,731,Yangon Downtown -  Ko Aung,P07,2,"5,500",cash,check
+23-Mar-2025,INV-00398,732,yangon hlaing - ko zaw,P03,1,"12,000",Card,
+23-Mar-2025,INV-00399,733, Naypyitaw - Ma Nilar  ,P05,3,"11,500", Card,
+23-Mar-2025,INV-00399,734,Naypyitaw - MA NILAR,P04,2,"6,800",card,
+23-Mar-2025,INV-00399,735,Naypyitaw - MA NILAR,P10,2,"4,200",card,promo
+24-Mar-2025,INV-00400,736,Naypyitaw   - ko kyaw,P01,1,"18,500",Card,
+24-Mar-2025,INV-00401,737,YANGON DOWNTOWN - MA HNIN,P05,13,"11,500",Cash,
+24-Mar-2025,INV-00401,738,Yangon Downtown - Ma Hnin,P02,9,"9,500", Cash,
+24-Mar-2025,INV-00402,739,Yangon Hlaing - Ko Zaw  ,P02,1,"9,500",Cash,
+24-Mar-2025,INV-00403,740,YANGON DOWNTOWN - Ko Aung,P04,2,"6,800",mobile pay,
+24-Mar-2025,INV-00403,741,yangon downtown - Ko Aung,P03,1,"12,000",Mobile Pay,
+24-Mar-2025,INV-00404,742,Taunggyi - Ma Su  ,P09,1,"7,900",Mobile Pay,
+24-Mar-2025,INV-00404,743,taunggyi - ma su,P09,1,"7,900",mobile pay,promo
+24-Mar-2025,INV-00405,744,Ygn Downtown - Ma Hnin,P02,1,"9,500",Mobile Pay,promo
+25-Mar-2025,INV-00406,745,YANGON HLAING - ko zaw,P01,2,"18,500",Card,
+25-Mar-2025,INV-00406,746,Yangon Hlaing - Ko Zaw,P02,2,"9,500",CARD,
+25-Mar-2025,INV-00407,747,Taunggyi - Ma Su,P02,1,"9,500",Mobile Pay,promo
+25-Mar-2025,INV-00407,748,Taunggyi - Ma Su,P05,1,"11,500",Mobile Pay,
+25-Mar-2025,INV-00407,749,taunggyi - Ma Su,P08,2,"3,200",Mobile Pay,
+25-Mar-2025,INV-00408,750,Mandalay - Ko Min  ,P01,4,"18,500",Card,
+25-Mar-2025,INV-00408,751,mdy - Ko Min,P06,1,"4,800",Card,
+25-Mar-2025,INV-00409,752,mdy - Ko Min,P09,2,"7,900",Cash,
+25-Mar-2025,INV-00409,753,mandalay - Ko Min,P07,2,"5,500",Cash,check
+25-Mar-2025,INV-00409,754,MANDALAY - Ko Min,P06,2,"4,800",Cash,
+25-Mar-2025,INV-00410,755,Naypyitaw - Ma Nilar,P02,2,"9,500",Cash  ,promo
+25-Mar-2025,INV-00411,756,Mdy - KO MIN,P02,1,"9,500",Cash,
+26-Mar-2025,INV-00412,757,Mandalay   - KO MIN,P03,2,"12,000",MOBILE PAY,
+26-Mar-2025,INV-00413,758,yangon hlaing - ko zaw,P01,14,"18,500",Card,check
+26-Mar-2025,INV-00413,759, Yangon Hlaing - Ko Zaw,P01,9,"18,500",card,
+26-Mar-2025,INV-00414,760,ygn hlaing - KO ZAW,P07,2,"5,500",Cash,
+26-Mar-2025,INV-00414,761,Yangon Hlaing -  Ko Zaw,P03,3,"12,000", Cash,
+26-Mar-2025,INV-00415,762,Naypyitaw -  Ko Kyaw,P06,3,"4,800",Card  ,check
+26-Mar-2025,INV-00415,763,NAYPYITAW - Ko Kyaw,P01,1,"18,500",Card,
+26-Mar-2025,INV-00416,764,Ygn Hlaing - Ko Zaw,P09,2,"7,900",Cash,
+26-Mar-2025,INV-00417,765,Yangon Downtown - Ko Aung,P07,2,"5,500",Cash,
+27-Mar-2025,INV-00418,766,yangon hlaing - ko zaw,P01,2,"18,500",CASH,
+27-Mar-2025,INV-00418,767, Yangon Hlaing -  Ko Zaw,P02,3,"9,500",Cash,check
+27-Mar-2025,INV-00419,768,Yangon Hlaing - Ma Thida,P07,2,"5,500",Cash,
+27-Mar-2025,INV-00420,769,Yangon Downtown - Ko Aung  ,P01,2,"18,500",cash,check
+27-Mar-2025,INV-00421,770,MDY - Ma Ei,P01,1,"18,500",Cash,
+27-Mar-2025,INV-00421,771,MANDALAY - Ma Ei,P09,1,"7,900", Cash,
+27-Mar-2025,INV-00422,772,Naypyitaw - MA NILAR,P08,2,"3,200",Cash,promo
+27-Mar-2025,INV-00422,773,Naypyitaw - ma nilar,P02,2,"9,500",cash,
+27-Mar-2025,INV-00422,774,Naypyitaw - ma nilar,P10,3,"4,200",Cash,check
+27-Mar-2025,INV-00423,775,Naypyitaw - Ko Kyaw,P01,2,"18,500",cash,
+28-Mar-2025,INV-00424,776,Taunggyi - Ko Htet,P09,2,"7,900",CASH,
+28-Mar-2025,INV-00424,777,taunggyi - Ko Htet,P10,1,"4,200",Cash,
+28-Mar-2025,INV-00425,778,Mdy - Ma Ei,P04,10,"6,800",Mobile Pay,
+28-Mar-2025,INV-00425,779,Mdy - Ma Ei,P05,16,"11,500",mobile pay,
+28-Mar-2025,INV-00425,780,mandalay - Ma Ei,P06,10,"4,800",mobile pay,
+28-Mar-2025,INV-00426,781,naypyitaw - KO KYAW,P06,1,"4,800",Cash  ,
+28-Mar-2025,INV-00427,782,MDY - Ko Min,P01,9,"18,500",cash,
+28-Mar-2025,INV-00428,783,Naypyitaw - Ko Kyaw,P04,4,"6,800",Mobile Pay,
+28-Mar-2025,INV-00428,784,naypyitaw - Ko Kyaw,P10,2,"4,200",Mobile Pay  ,
+29-Mar-2025,INV-00429,785,YANGON HLAING - KO ZAW,P02,1,"9,500",Cash,
+29-Mar-2025,INV-00430,786,Yangon Hlaing -  Ma Thida,P08,1,"3,200",Cash,
+29-Mar-2025,INV-00431,787,Mdy - Ko Min,P03,3,"12,000",mobile pay,promo
+29-Mar-2025,INV-00431,788,Mdy - Ko Min,P05,4,"11,500",mobile pay,promo
+29-Mar-2025,INV-00432,789,mandalay - Ma Ei,P04,2,"6,800",Cash,
+29-Mar-2025,INV-00433,790,ygn downtown - KO AUNG,P04,2,"6,800",Mobile Pay,
+30-Mar-2025,INV-00434,791,Yangon Hlaing - Ko Zaw,P05,9,"11,500",Mobile Pay  ,promo
+30-Mar-2025,INV-00434,792,Yangon Hlaing - ko zaw,P01,10,"18,500",Mobile Pay,
+30-Mar-2025,INV-00435,793,yangon downtown - Ma Hnin,P06,3,"4,800", Cash,check
+30-Mar-2025,INV-00435,794,Ygn Downtown - Ma Hnin  ,P01,1,"18,500",Cash,
+30-Mar-2025,INV-00436,795,Ygn Downtown - Ko Aung,P04,1,"6,800",Mobile Pay,
+30-Mar-2025,INV-00436,796,Yangon Downtown - ko aung,P04,2,"6,800",MOBILE PAY,promo
+30-Mar-2025,INV-00437,797,Yangon Downtown - Ma Hnin,P07,4,"5,500",cash,
+30-Mar-2025,INV-00437,798,Ygn Downtown   - Ma Hnin,P01,4,"18,500",cash,check
+30-Mar-2025,INV-00438,799,Yangon Downtown - Ko Aung,P09,4,"7,900", Mobile Pay,check
+30-Mar-2025,INV-00439,800,MANDALAY - Ma Ei,P01,1,"18,500",mobile pay,
+30-Mar-2025,INV-00440,801,YANGON DOWNTOWN - Ko Aung  ,P09,2,"7,900",cash,
+30-Mar-2025,INV-00440,802,ygn downtown - Ko Aung,P06,1,"4,800",cash,
+31-Mar-2025,INV-00441,803,yangon downtown - Ma Hnin  ,P01,1,"18,500",Mobile Pay,
+31-Mar-2025,INV-00442,804,YANGON DOWNTOWN - MA HNIN,P08,8,"3,200",mobile pay,
+31-Mar-2025,INV-00442,805,yangon downtown - Ma Hnin,P02,9,"9,500",Mobile Pay,
+31-Mar-2025,INV-00443,806,mdy - Ma Ei,P03,3,"12,000",Mobile Pay,
+31-Mar-2025,INV-00443,807,mdy - Ma Ei  ,P05,2,"11,500",MOBILE PAY,promo
+31-Mar-2025,INV-00443,808,Mdy - Ma Ei,P01,2,"18,500",Mobile Pay  ,promo
+31-Mar-2025,INV-00444,809,Naypyitaw - ko kyaw,P02,1,"9,500",Cash  ,
+31-Mar-2025,INV-00444,810,Naypyitaw - Ko Kyaw,P04,3,"6,800",Cash,check
+31-Mar-2025,INV-00445,811,Ygn Hlaing   - KO ZAW,P10,4,"4,200",cash,check
+31-Mar-2025,INV-00446,812,Yangon Hlaing - Ma Thida,P08,1,"3,200",Cash,check
