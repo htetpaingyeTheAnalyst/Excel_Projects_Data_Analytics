@@ -2,9 +2,9 @@
 
 An interactive Excel dashboard built from four months of raw branch sales exports. It turns messy files into one clean dataset and answers practical questions about sales, products, branches, staff and payment habits.
 
-![Dashboard preview](/Excel_Projects_Data_Analytics/Images/Picture1.png)
+![Dashboard preview](Images/Picture1.png)
 
-![Dashboard preview](/Excel_Projects_Data_Analytics/Images/Picture2.png)
+![Dashboard preview](Images/Picture2.png)
 ---
 
 ## Project Overview
